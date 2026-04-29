@@ -1,4 +1,4 @@
-package com.tmdb.app.ui;
+package com.tmdb.app.util;
 
 import com.tmdb.app.model.Movie;
 import com.tmdb.app.model.MovieDetail;
