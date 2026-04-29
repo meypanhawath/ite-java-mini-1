@@ -1,0 +1,35 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'com.tmdb.app'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+run {
+    standardInput = System.in
+}
+
+dependencies {
+    implementation 'org.slf4j:slf4j-simple:2.0.9'
+    implementation 'org.apache.httpcomponents.client5:httpclient5:5.2.1'
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.15.2'
+    compileOnly 'org.projectlombok:lombok:1.18.36'
+    annotationProcessor 'org.projectlombok:lombok:1.18.36'
+    implementation 'org.nocrala.tools.texttablefmt:text-table-formatter:1.2.4'
+}
+
+application {
+    mainClass = 'com.tmdb.app.Main'
+}
+
+java {
+    toolchain {
+        sourceCompatibility = '21'
+        targetCompatibility = '21'
+    }
+}
